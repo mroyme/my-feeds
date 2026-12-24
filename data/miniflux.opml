@@ -2,31 +2,28 @@
 <opml version="2.0" xmlns:miniflux="https://miniflux.app/opml">
     <head>
         <title>Miniflux</title>
-        <dateCreated>Wed, 23 Dec 2026 00:06:13 UTC</dateCreated>
+        <dateCreated>Thu, 24 Dec 2026 00:06:18 UTC</dateCreated>
     </head>
     <body>
         <outline text="Comics">
             <outline title="xkcd.com" text="xkcd.com" xmlUrl="https://xkcd.com/rss.xml" htmlUrl="https://xkcd.com/" type="rss"></outline>
         </outline>
         <outline text="Gaming">
-            <outline title="Gamestudies.org" text="Gamestudies.org" xmlUrl="https://gamestudies.org/rss.php" htmlUrl="https://gamestudies.org" type="rss"></outline>
             <outline title="fuzzy notepad" text="fuzzy notepad" xmlUrl="https://eev.ee/feeds/atom.xml" htmlUrl="https://eev.ee/" type="rss"></outline>
+            <outline title="Gamestudies.org" text="Gamestudies.org" xmlUrl="https://gamestudies.org/rss.php" htmlUrl="https://gamestudies.org" type="rss"></outline>
         </outline>
         <outline text="Tech (Individuals)">
-            <outline title="Adrian Roselli" text="Adrian Roselli" xmlUrl="https://adrianroselli.com/feed" htmlUrl="https://adrianroselli.com" type="rss"></outline>
-            <outline title="daniel.haxx.se" text="daniel.haxx.se" xmlUrl="https://daniel.haxx.se/blog/feed/" htmlUrl="https://daniel.haxx.se/blog" type="rss"></outline>
-            <outline title="Fourmilog:  None Dare Call It Reason" text="Fourmilog:  None Dare Call It Reason" xmlUrl="https://www.fourmilab.ch/fourmilog/atom_10.xml" htmlUrl="http://www.fourmilab.ch/fourmilog/" type="rss"></outline>
-            <outline title="Madhurjya Roy" text="Madhurjya Roy" xmlUrl="https://www.mroy.me/rss" htmlUrl="https://www.mroy.me" description="Writing by Madhurjya Roy" type="rss"></outline>
-            <outline title="Posts on parasrah" text="Posts on parasrah" xmlUrl="https://blog.parasrah.com/posts/index.xml" htmlUrl="https://blog.parasrah.com/posts/" description="Recent content in Posts on parasrah" type="rss"></outline>
             <outline title="Scott Hanselman&#39;s Blog" text="Scott Hanselman&#39;s Blog" xmlUrl="http://feeds.hanselman.com/ScottHanselman" htmlUrl="https://www.hanselman.com/blog/" type="rss"></outline>
-            <outline title="マリウス" text="マリウス" xmlUrl="https://xn--gckvb8fzb.com/index.xml" htmlUrl="https://xn--gckvb8fzb.com/" description="The Journal of マリウス" type="rss"></outline>
+            <outline title="Adrian Roselli" text="Adrian Roselli" xmlUrl="https://adrianroselli.com/feed" htmlUrl="https://adrianroselli.com" type="rss"></outline>
             <outline title="Andrew Kelley" text="Andrew Kelley" xmlUrl="https://andrewkelley.me/rss.xml" htmlUrl="http://andrewkelley.me/rss.xml" type="rss"></outline>
-            <outline title="Arthur O’Dwyer" text="Arthur O’Dwyer" xmlUrl="https://quuxplusone.github.io/blog/feed.xml" htmlUrl="https://quuxplusone.github.io/blog/" type="rss"></outline>
+            <outline title="Arthur O’Dwyer" text="Arthur O’Dwyer" xmlUrl="https://quuxplusone.github.io/blog/feed.xml" htmlUrl="https://quuxplusone.github.io/blog/" miniflux:disabled="true" type="rss"></outline>
             <outline title="Coding Horror" text="Coding Horror" xmlUrl="https://blog.codinghorror.com/rss/" htmlUrl="https://blog.codinghorror.com/" type="rss"></outline>
             <outline title="Computer, Enhance!" text="Computer, Enhance!" xmlUrl="https://www.computerenhance.com/feed" htmlUrl="https://www.computerenhance.com" type="rss"></outline>
             <outline title="DaedTech" text="DaedTech" xmlUrl="https://daedtech.com/feed" htmlUrl="https://daedtech.com/" type="rss"></outline>
+            <outline title="daniel.haxx.se" text="daniel.haxx.se" xmlUrl="https://daniel.haxx.se/blog/feed/" htmlUrl="https://daniel.haxx.se/blog" type="rss"></outline>
             <outline title="Drew DeVault&#39;s blog" text="Drew DeVault&#39;s blog" xmlUrl="https://drewdevault.com/blog/index.xml" htmlUrl="https://drewdevault.com" type="rss"></outline>
             <outline title="fasterthanli.me" text="fasterthanli.me" xmlUrl="https://fasterthanli.me/index.xml" htmlUrl="https://fasterthanli.me" type="rss"></outline>
+            <outline title="Fourmilog:  None Dare Call It Reason" text="Fourmilog:  None Dare Call It Reason" xmlUrl="https://www.fourmilab.ch/fourmilog/atom_10.xml" htmlUrl="http://www.fourmilab.ch/fourmilog/" type="rss"></outline>
             <outline title="Ham Vocke - Tech Feed" text="Ham Vocke - Tech Feed" xmlUrl="https://hamvocke.com/feed-tech.xml" htmlUrl="https://hamvocke.com/" description="Software engineering, leadership, and technology" type="rss"></outline>
             <outline title="https://danluu.com/atom/index.xml" text="https://danluu.com/atom/index.xml" xmlUrl="https://danluu.com/atom.xml" htmlUrl="https://danluu.com/atom/index.xml" type="rss"></outline>
             <outline title="Jake Archibald&#39;s blog" text="Jake Archibald&#39;s blog" xmlUrl="https://jakearchibald.com/posts.rss" htmlUrl="https://jakearchibald.com/" type="rss"></outline>
@@ -40,10 +37,12 @@
             <outline title="Peter Norvig" text="Peter Norvig" xmlUrl="https://norvig.com/rss-feed.xml" htmlUrl="http://www.norvig.com" type="rss"></outline>
             <outline title="ploeh blog" text="ploeh blog" xmlUrl="https://blog.ploeh.dk/atom" htmlUrl="https://blog.ploeh.dk" type="rss"></outline>
             <outline title="Posts on Carlos Becker" text="Posts on Carlos Becker" xmlUrl="https://carlosbecker.com/posts/index.xml" htmlUrl="https://carlosbecker.com/posts/" description="Recent content in Posts on Carlos Becker" type="rss"></outline>
+            <outline title="Posts on parasrah" text="Posts on parasrah" xmlUrl="https://blog.parasrah.com/posts/index.xml" htmlUrl="https://blog.parasrah.com/posts/" description="Recent content in Posts on parasrah" type="rss"></outline>
             <outline title="rakyll.org" text="rakyll.org" xmlUrl="https://rakyll.org/index.xml" htmlUrl="https://rakyll.org/" type="rss"></outline>
             <outline title="Register Spill" text="Register Spill" xmlUrl="https://registerspill.thorstenball.com/feed" htmlUrl="https://registerspill.thorstenball.com" type="rss"></outline>
             <outline title="Sacha Chua" text="Sacha Chua" xmlUrl="https://sachachua.com/blog/feed/" htmlUrl="https://sachachua.com/blog/feed/" type="rss"></outline>
             <outline title="The Pragmatic Engineer" text="The Pragmatic Engineer" xmlUrl="https://feeds.feedburner.com/ThePragmaticEngineer" htmlUrl="https://blog.pragmaticengineer.com/" type="rss"></outline>
+            <outline title="マリウス" text="マリウス" xmlUrl="https://xn--gckvb8fzb.com/index.xml" htmlUrl="https://xn--gckvb8fzb.com/" description="The Journal of マリウス" type="rss"></outline>
         </outline>
         <outline text="Tech (Organizations)">
             <outline title="Atlassian Developer Blog" text="Atlassian Developer Blog" xmlUrl="https://atlassianblog.wpengine.com/feed/" htmlUrl="https://developer.atlassian.com/blog/feed.xml" miniflux:disabled="true" type="rss"></outline>
@@ -61,7 +60,7 @@
             <outline title="Netflix TechBlog" text="Netflix TechBlog" xmlUrl="https://netflixtechblog.com/feed" htmlUrl="https://netflixtechblog.com/feed" miniflux:disabled="true" type="rss"></outline>
             <outline title="Nordic APIs" text="Nordic APIs" xmlUrl="http://nordicapis.com/feed/" htmlUrl="http://nordicapis.com/feed/" miniflux:disabled="true" type="rss"></outline>
             <outline title="Prometheus Blog" text="Prometheus Blog" xmlUrl="https://prometheus.io/blog/feed.xml" htmlUrl="http://prometheus.io/blog/feed.xml" miniflux:disabled="true" type="rss"></outline>
-            <outline title="Python" text="Python" xmlUrl="https://devblogs.microsoft.com/python/feed/" htmlUrl="https://devblogs.microsoft.com/python/feed/" type="rss"></outline>
+            <outline title="Python" text="Python" xmlUrl="https://devblogs.microsoft.com/python/feed/" htmlUrl="https://devblogs.microsoft.com/python/feed/" miniflux:disabled="true" type="rss"></outline>
             <outline title="Slack Engineering" text="Slack Engineering" xmlUrl="https://slack.engineering/feed/" htmlUrl="https://slack.engineering/feed" type="rss"></outline>
             <outline title="Spotify Engineering" text="Spotify Engineering" xmlUrl="https://engineering.atspotify.com/feed/" htmlUrl="https://engineering.atspotify.com/feed/" type="rss"></outline>
             <outline title="Stack Overflow Blog" text="Stack Overflow Blog" xmlUrl="https://stackoverflow.blog/feed/" htmlUrl="https://stackoverflow.blog/feed/" miniflux:disabled="true" type="rss"></outline>
